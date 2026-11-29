@@ -187,7 +187,7 @@ Recommends: %{name}-ui-sdl = %{EVRD}
 
 Summary:	QEMU is a FAST! processor emulator
 Name:		qemu
-Version:	11.1.3
+Version:	11.1.4
 Release:	%{?beta:0.%{beta}.}1
 Group:		Emulators
 Epoch:		1
