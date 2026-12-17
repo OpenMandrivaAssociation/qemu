@@ -2080,3 +2080,6 @@ systemctl --system try-restart systemd-binfmt.service &>/dev/null || :
 %{_bindir}/qemu-system-hexagon
 %{_datadir}/systemtap/tapset/qemu-system-hexagon*.stp
 %{_mandir}/man1/qemu-system-hexagon.1*
+%{_datadir}/%{name}/hexagon-hypervisor-license.txt
+%{_datadir}/%{name}/hexagon_booter_*
+%{_datadir}/%{name}/hexagon_loadlinux_*
