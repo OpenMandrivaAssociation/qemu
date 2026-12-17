@@ -96,8 +96,8 @@ diff -Nru -x '*.1~' qemu-11.1.1/qapi/ui.json qemu-11.1.1/qapi/ui.json
 +
 +##
  # @DisplayEGLHeadless:
+ #     EGL headless display options.
  #
- # EGL headless display options.
 @@ -1496,6 +1527,8 @@
  #
  # @gtk: The GTK user interface.
